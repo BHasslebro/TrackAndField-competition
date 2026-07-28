@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "bootstrap": "^4.0.0-alpha.6",
-    "firebase": "^3.9.0",
+    "firebase": "^12.16.0",
     "prop-types": "^15.5.9",
     "react": "^15.5.4",
     "react-addons-css-transition-group": "^15.5.2",
